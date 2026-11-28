@@ -18,6 +18,22 @@ Prototypes built to work through practical problems in AI oversight: assessing r
 
 ---
 
+## Problem
+
+AI systems keep landing in public health and local government before anyone has settled who checks them, what gets measured, or what happens when a check fails. In my work on those systems, the hard questions were rarely about the model itself. They were about oversight, and most oversight tooling stays abstract.
+
+## Goal
+
+I wanted to make AI oversight concrete. The idea was to turn vague governance principles into things you can actually look at and click through, like a risk score, a fairness view, or a layer that routes requests across vendors.
+
+## Approach
+
+I built four browser-based prototypes, each taking on one practical problem: scoring risk before deployment, reducing dependence on a single LLM vendor, watching for bias after deployment, and comparing policy costs. They run on sample or simulated data so the ideas are easy to inspect without touching any agency's real data.
+
+## Impact
+
+These give an oversight team something they can poke at instead of a document they have to imagine. They are prototypes, not deployed systems, but they show what practical AI governance can look like in a form other people can borrow, critique, and build on.
+
 > [!NOTE]
 > **These are prototypes.** They run in the browser with sample or simulated data. None is deployed in an agency or company, and the figures they display are illustrative.
 
@@ -29,10 +45,6 @@ Prototypes built to work through practical problems in AI oversight: assessing r
 | [**Multi-LLM Orchestration Platform**](https://github.com/eaglepython/multi-llm-orchestration-platform) | Routing requests across providers to reduce vendor dependence | Front-end prototype, backend in draft |
 | [**AI Ethics Monitoring Dashboard**](https://github.com/eaglepython/ai-ethics-monitoring-dashboard) | Which bias and fairness measures an oversight team needs on one screen | Front-end prototype, simulated data |
 | [**Policy Analysis Dashboard**](https://github.com/eaglepython/policy-analysis-dashboard) | Market concentration (HHI) and cost comparisons from an uploaded CSV | Working app, example data |
-
-## Why I built them
-
-I have worked on AI systems in public health and local government, where the hard questions are rarely about the model. They are about who checks it, what gets measured, and what happens when a check fails. Building these prototypes was my way of making those questions concrete.
 
 ## Contact
 
